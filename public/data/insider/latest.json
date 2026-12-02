@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-27T20:57:49.449Z",
-  "as_of": "2026-11-27",
+  "generated_at": "2026-12-02T13:51:54.390Z",
+  "as_of": "2026-12-02",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",
@@ -20,14 +20,14 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 16
+        "plannedSalesExcluded": 15
       },
       "transactions": []
     },
     {
       "ticker": "MSFT",
       "cik": 789019,
-      "form4_filings_scanned": 45,
+      "form4_filings_scanned": 39,
       "summary": {
         "signalTransactionCount": 1,
         "score": -28,
@@ -55,7 +55,7 @@
     {
       "ticker": "NVDA",
       "cik": 1045810,
-      "form4_filings_scanned": 15,
+      "form4_filings_scanned": 13,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -72,7 +72,7 @@
     {
       "ticker": "GOOGL",
       "cik": 1652044,
-      "form4_filings_scanned": 34,
+      "form4_filings_scanned": 39,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -99,7 +99,7 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 11
+        "plannedSalesExcluded": 10
       },
       "transactions": []
     },
@@ -140,7 +140,7 @@
     {
       "ticker": "XOM",
       "cik": 2115436,
-      "form4_filings_scanned": 11,
+      "form4_filings_scanned": 16,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -157,7 +157,7 @@
     {
       "ticker": "KO",
       "cik": 21344,
-      "form4_filings_scanned": 5,
+      "form4_filings_scanned": 6,
       "summary": {
         "signalTransactionCount": 3,
         "score": -63,
@@ -207,14 +207,14 @@
       "cik": 200406,
       "form4_filings_scanned": 5,
       "summary": {
-        "signalTransactionCount": 3,
-        "score": -63,
+        "signalTransactionCount": 1,
+        "score": -28,
         "netDirection": -1,
         "buyCount": 0,
-        "sellCount": 3,
-        "distinctInsiders": 2,
+        "sellCount": 1,
+        "distinctInsiders": 1,
         "buyValueUsd": 0,
-        "sellValueUsd": 12947986,
+        "sellValueUsd": 3717546,
         "plannedSalesExcluded": 0
       },
       "transactions": [
@@ -226,26 +226,6 @@
           "shares": 13072,
           "price": 284.39,
           "value": 3717546,
-          "plan10b51": false
-        },
-        {
-          "date": "2026-09-02",
-          "insider": "Schmid Timothy",
-          "role": "EVP, WW Chair, MedTech",
-          "code": "S",
-          "shares": 11070,
-          "price": 274.74,
-          "value": 3041372,
-          "plan10b51": false
-        },
-        {
-          "date": "2026-09-02",
-          "insider": "Schmid Timothy",
-          "role": "EVP, WW Chair, MedTech",
-          "code": "S",
-          "shares": 22527,
-          "price": 274.74,
-          "value": 6189068,
           "plan10b51": false
         }
       ]
@@ -287,7 +267,7 @@
     {
       "ticker": "BAC",
       "cik": 70858,
-      "form4_filings_scanned": 32,
+      "form4_filings_scanned": 31,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -321,7 +301,7 @@
     {
       "ticker": "CVX",
       "cik": 93410,
-      "form4_filings_scanned": 7,
+      "form4_filings_scanned": 5,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -355,7 +335,7 @@
     {
       "ticker": "GM",
       "cik": 1467858,
-      "form4_filings_scanned": 2,
+      "form4_filings_scanned": 3,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "engine_version": "0.1.0",
-  "generated_at": "2026-11-27T20:56:27.059481+00:00",
+  "generated_at": "2026-12-02T13:49:15.251777+00:00",
   "as_of": "2026-09-30",
   "universe": [
     "AAPL",
@@ -34,324 +34,324 @@
   "exposures": [
     {
       "ticker": "AAPL",
-      "n_obs": 248,
+      "n_obs": 245,
       "confidence": "ok",
       "abstain_reason": null,
-      "alpha_daily": 0.000687,
-      "alpha_annualized": 0.1891,
-      "r2": 0.3775,
-      "condition_number": 76115.3,
+      "alpha_daily": 0.00063,
+      "alpha_annualized": 0.1719,
+      "r2": 0.378,
+      "condition_number": 75478.2,
       "betas": [
         {
           "factor": "Mkt-RF",
-          "beta": 1.2287,
-          "se": 0.1236,
-          "t_stat": 9.94,
+          "beta": 1.233,
+          "se": 0.1245,
+          "t_stat": 9.91,
           "significant": true
         },
         {
           "factor": "SMB",
-          "beta": -0.3385,
-          "se": 0.1634,
-          "t_stat": -2.07,
+          "beta": -0.3386,
+          "se": 0.1653,
+          "t_stat": -2.05,
           "significant": true
         },
         {
           "factor": "HML",
-          "beta": -0.5021,
-          "se": 0.1526,
-          "t_stat": -3.29,
+          "beta": -0.5006,
+          "se": 0.1538,
+          "t_stat": -3.25,
           "significant": true
         },
         {
           "factor": "RMW",
-          "beta": 0.327,
-          "se": 0.134,
-          "t_stat": 2.44,
+          "beta": 0.3375,
+          "se": 0.136,
+          "t_stat": 2.48,
           "significant": true
         },
         {
           "factor": "CMA",
-          "beta": 1.5764,
-          "se": 0.1912,
-          "t_stat": 8.24,
+          "beta": 1.5837,
+          "se": 0.1928,
+          "t_stat": 8.22,
           "significant": true
         },
         {
           "factor": "Mom",
-          "beta": 0.0177,
-          "se": 0.0795,
-          "t_stat": 0.22,
+          "beta": 0.0217,
+          "se": 0.0802,
+          "t_stat": 0.27,
           "significant": false
         }
       ]
     },
     {
       "ticker": "MSFT",
-      "n_obs": 248,
+      "n_obs": 245,
       "confidence": "ok",
       "abstain_reason": null,
-      "alpha_daily": 0.000514,
-      "alpha_annualized": 0.1382,
-      "r2": 0.4826,
-      "condition_number": 76115.3,
+      "alpha_daily": 0.000591,
+      "alpha_annualized": 0.1606,
+      "r2": 0.4825,
+      "condition_number": 75478.2,
       "betas": [
         {
           "factor": "Mkt-RF",
-          "beta": 0.9132,
-          "se": 0.1497,
-          "t_stat": 6.1,
+          "beta": 0.9092,
+          "se": 0.1505,
+          "t_stat": 6.04,
           "significant": true
         },
         {
           "factor": "SMB",
-          "beta": -0.6958,
-          "se": 0.1979,
-          "t_stat": -3.52,
+          "beta": -0.69,
+          "se": 0.1999,
+          "t_stat": -3.45,
           "significant": true
         },
         {
           "factor": "HML",
-          "beta": -0.2932,
-          "se": 0.1848,
-          "t_stat": -1.59,
+          "beta": -0.3033,
+          "se": 0.186,
+          "t_stat": -1.63,
           "significant": false
         },
         {
           "factor": "RMW",
-          "beta": -0.2577,
-          "se": 0.1623,
-          "t_stat": -1.59,
+          "beta": -0.2604,
+          "se": 0.1645,
+          "t_stat": -1.58,
           "significant": false
         },
         {
           "factor": "CMA",
-          "beta": -1.0353,
-          "se": 0.2316,
-          "t_stat": -4.47,
+          "beta": -1.0355,
+          "se": 0.2331,
+          "t_stat": -4.44,
           "significant": true
         },
         {
           "factor": "Mom",
-          "beta": -0.9052,
-          "se": 0.0963,
-          "t_stat": -9.4,
+          "beta": -0.9067,
+          "se": 0.097,
+          "t_stat": -9.35,
           "significant": true
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "n_obs": 248,
+      "n_obs": 245,
       "confidence": "ok",
       "abstain_reason": null,
-      "alpha_daily": 0.000509,
-      "alpha_annualized": 0.1367,
-      "r2": 0.5952,
-      "condition_number": 76115.3,
+      "alpha_daily": 0.000552,
+      "alpha_annualized": 0.1493,
+      "r2": 0.5985,
+      "condition_number": 75478.2,
       "betas": [
         {
           "factor": "Mkt-RF",
-          "beta": 1.4157,
-          "se": 0.1524,
-          "t_stat": 9.29,
+          "beta": 1.4096,
+          "se": 0.1526,
+          "t_stat": 9.24,
           "significant": true
         },
         {
           "factor": "SMB",
-          "beta": -0.2846,
-          "se": 0.2014,
-          "t_stat": -1.41,
+          "beta": -0.3106,
+          "se": 0.2027,
+          "t_stat": -1.53,
           "significant": false
         },
         {
           "factor": "HML",
-          "beta": -0.2159,
-          "se": 0.1881,
-          "t_stat": -1.15,
+          "beta": -0.194,
+          "se": 0.1886,
+          "t_stat": -1.03,
           "significant": false
         },
         {
           "factor": "RMW",
-          "beta": 0.5633,
-          "se": 0.1652,
-          "t_stat": 3.41,
+          "beta": 0.5361,
+          "se": 0.1668,
+          "t_stat": 3.21,
           "significant": true
         },
         {
           "factor": "CMA",
-          "beta": -1.1867,
-          "se": 0.2357,
-          "t_stat": -5.03,
+          "beta": -1.2087,
+          "se": 0.2364,
+          "t_stat": -5.11,
           "significant": true
         },
         {
           "factor": "Mom",
-          "beta": 0.5235,
-          "se": 0.098,
-          "t_stat": 5.34,
+          "beta": 0.5144,
+          "se": 0.0984,
+          "t_stat": 5.23,
           "significant": true
         }
       ]
     },
     {
       "ticker": "JPM",
-      "n_obs": 248,
+      "n_obs": 245,
       "confidence": "ok",
       "abstain_reason": null,
-      "alpha_daily": -0.000389,
-      "alpha_annualized": -0.0934,
-      "r2": 0.3305,
-      "condition_number": 76115.3,
+      "alpha_daily": -0.000345,
+      "alpha_annualized": -0.0833,
+      "r2": 0.3304,
+      "condition_number": 75478.2,
       "betas": [
         {
           "factor": "Mkt-RF",
-          "beta": 1.0794,
-          "se": 0.1169,
-          "t_stat": 9.23,
+          "beta": 1.0767,
+          "se": 0.1176,
+          "t_stat": 9.15,
           "significant": true
         },
         {
           "factor": "SMB",
-          "beta": -0.0642,
-          "se": 0.1545,
-          "t_stat": -0.42,
+          "beta": -0.0544,
+          "se": 0.1562,
+          "t_stat": -0.35,
           "significant": false
         },
         {
           "factor": "HML",
-          "beta": 0.7836,
-          "se": 0.1443,
-          "t_stat": 5.43,
+          "beta": 0.7753,
+          "se": 0.1453,
+          "t_stat": 5.33,
           "significant": true
         },
         {
           "factor": "RMW",
-          "beta": 0.0869,
-          "se": 0.1268,
-          "t_stat": 0.69,
+          "beta": 0.0831,
+          "se": 0.1286,
+          "t_stat": 0.65,
           "significant": false
         },
         {
           "factor": "CMA",
-          "beta": -0.1275,
-          "se": 0.1808,
+          "beta": -0.1294,
+          "se": 0.1821,
           "t_stat": -0.71,
           "significant": false
         },
         {
           "factor": "Mom",
-          "beta": -0.0179,
-          "se": 0.0752,
-          "t_stat": -0.24,
+          "beta": -0.0196,
+          "se": 0.0758,
+          "t_stat": -0.26,
           "significant": false
         }
       ]
     },
     {
       "ticker": "XOM",
-      "n_obs": 248,
+      "n_obs": 245,
       "confidence": "ok",
       "abstain_reason": null,
-      "alpha_daily": 0.001383,
-      "alpha_annualized": 0.4166,
-      "r2": 0.1528,
-      "condition_number": 76115.3,
+      "alpha_daily": 0.00134,
+      "alpha_annualized": 0.4013,
+      "r2": 0.1548,
+      "condition_number": 75478.2,
       "betas": [
         {
           "factor": "Mkt-RF",
-          "beta": -0.2416,
-          "se": 0.1516,
-          "t_stat": -1.59,
+          "beta": -0.2369,
+          "se": 0.1525,
+          "t_stat": -1.55,
           "significant": false
         },
         {
           "factor": "SMB",
-          "beta": -0.4181,
-          "se": 0.2003,
+          "beta": -0.4228,
+          "se": 0.2025,
           "t_stat": -2.09,
           "significant": true
         },
         {
           "factor": "HML",
-          "beta": 0.5788,
-          "se": 0.187,
-          "t_stat": 3.1,
+          "beta": 0.5785,
+          "se": 0.1884,
+          "t_stat": 3.07,
           "significant": true
         },
         {
           "factor": "RMW",
-          "beta": -0.0718,
-          "se": 0.1643,
-          "t_stat": -0.44,
+          "beta": -0.0553,
+          "se": 0.1667,
+          "t_stat": -0.33,
           "significant": false
         },
         {
           "factor": "CMA",
-          "beta": 0.2661,
-          "se": 0.2344,
-          "t_stat": 1.14,
+          "beta": 0.2789,
+          "se": 0.2361,
+          "t_stat": 1.18,
           "significant": false
         },
         {
           "factor": "Mom",
-          "beta": -0.0094,
-          "se": 0.0975,
-          "t_stat": -0.1,
+          "beta": -0.0034,
+          "se": 0.0983,
+          "t_stat": -0.03,
           "significant": false
         }
       ]
     },
     {
       "ticker": "KO",
-      "n_obs": 248,
+      "n_obs": 245,
       "confidence": "ok",
       "abstain_reason": null,
-      "alpha_daily": 0.001256,
-      "alpha_annualized": 0.3721,
-      "r2": 0.24,
-      "condition_number": 76115.3,
+      "alpha_daily": 0.001233,
+      "alpha_annualized": 0.3642,
+      "r2": 0.2377,
+      "condition_number": 75478.2,
       "betas": [
         {
           "factor": "Mkt-RF",
-          "beta": 0.2177,
-          "se": 0.1039,
+          "beta": 0.2186,
+          "se": 0.1044,
           "t_stat": 2.09,
           "significant": true
         },
         {
           "factor": "SMB",
-          "beta": 0.1423,
-          "se": 0.1373,
-          "t_stat": 1.04,
+          "beta": 0.1595,
+          "se": 0.1387,
+          "t_stat": 1.15,
           "significant": false
         },
         {
           "factor": "HML",
-          "beta": 0.0006,
-          "se": 0.1282,
-          "t_stat": 0.01,
+          "beta": -0.0066,
+          "se": 0.129,
+          "t_stat": -0.05,
           "significant": false
         },
         {
           "factor": "RMW",
-          "beta": 0.4594,
-          "se": 0.1127,
-          "t_stat": 4.08,
+          "beta": 0.4601,
+          "se": 0.1141,
+          "t_stat": 4.03,
           "significant": true
         },
         {
           "factor": "CMA",
-          "beta": 0.4614,
-          "se": 0.1607,
-          "t_stat": 2.87,
+          "beta": 0.4616,
+          "se": 0.1617,
+          "t_stat": 2.85,
           "significant": true
         },
         {
           "factor": "Mom",
-          "beta": -0.109,
-          "se": 0.0668,
-          "t_stat": -1.63,
+          "beta": -0.1088,
+          "se": 0.0673,
+          "t_stat": -1.62,
           "significant": false
         }
       ]
