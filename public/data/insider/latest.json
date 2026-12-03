@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-02T13:51:54.390Z",
-  "as_of": "2026-12-02",
+  "generated_at": "2026-12-03T14:51:22.899Z",
+  "as_of": "2026-12-03",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",
@@ -10,7 +10,7 @@
     {
       "ticker": "AAPL",
       "cik": 320193,
-      "form4_filings_scanned": 27,
+      "form4_filings_scanned": 26,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -74,22 +74,33 @@
       "cik": 1652044,
       "form4_filings_scanned": 39,
       "summary": {
-        "signalTransactionCount": 0,
-        "score": 0,
-        "netDirection": 0,
+        "signalTransactionCount": 1,
+        "score": -28,
+        "netDirection": -1,
         "buyCount": 0,
-        "sellCount": 0,
-        "distinctInsiders": 0,
+        "sellCount": 1,
+        "distinctInsiders": 1,
         "buyValueUsd": 0,
-        "sellValueUsd": 0,
+        "sellValueUsd": 23917,
         "plannedSalesExcluded": 3
       },
-      "transactions": []
+      "transactions": [
+        {
+          "date": "2026-12-01",
+          "insider": "ARNOLD FRANCES",
+          "role": "Director",
+          "code": "S",
+          "shares": 82,
+          "price": 291.67,
+          "value": 23917,
+          "plan10b51": false
+        }
+      ]
     },
     {
       "ticker": "AMZN",
       "cik": 1018724,
-      "form4_filings_scanned": 20,
+      "form4_filings_scanned": 19,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -106,7 +117,7 @@
     {
       "ticker": "META",
       "cik": 1326801,
-      "form4_filings_scanned": 35,
+      "form4_filings_scanned": 36,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -116,7 +127,7 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 64
+        "plannedSalesExcluded": 69
       },
       "transactions": []
     },
@@ -250,7 +261,7 @@
     {
       "ticker": "F",
       "cik": 37996,
-      "form4_filings_scanned": 15,
+      "form4_filings_scanned": 4,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -267,7 +278,7 @@
     {
       "ticker": "BAC",
       "cik": 70858,
-      "form4_filings_scanned": 31,
+      "form4_filings_scanned": 32,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -301,7 +312,7 @@
     {
       "ticker": "CVX",
       "cik": 93410,
-      "form4_filings_scanned": 5,
+      "form4_filings_scanned": 7,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
