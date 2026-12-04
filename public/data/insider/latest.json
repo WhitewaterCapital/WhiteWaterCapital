@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-03T14:51:22.899Z",
-  "as_of": "2026-12-03",
+  "generated_at": "2026-12-04T20:35:48.288Z",
+  "as_of": "2026-12-04",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",
@@ -10,7 +10,7 @@
     {
       "ticker": "AAPL",
       "cik": 320193,
-      "form4_filings_scanned": 26,
+      "form4_filings_scanned": 27,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -20,7 +20,7 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 15
+        "plannedSalesExcluded": 16
       },
       "transactions": []
     },
@@ -55,7 +55,7 @@
     {
       "ticker": "NVDA",
       "cik": 1045810,
-      "form4_filings_scanned": 13,
+      "form4_filings_scanned": 12,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -100,7 +100,7 @@
     {
       "ticker": "AMZN",
       "cik": 1018724,
-      "form4_filings_scanned": 19,
+      "form4_filings_scanned": 20,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -110,7 +110,7 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 10
+        "plannedSalesExcluded": 11
       },
       "transactions": []
     },
@@ -216,7 +216,7 @@
     {
       "ticker": "JNJ",
       "cik": 200406,
-      "form4_filings_scanned": 5,
+      "form4_filings_scanned": 4,
       "summary": {
         "signalTransactionCount": 1,
         "score": -28,
@@ -261,7 +261,7 @@
     {
       "ticker": "F",
       "cik": 37996,
-      "form4_filings_scanned": 4,
+      "form4_filings_scanned": 15,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -329,7 +329,7 @@
     {
       "ticker": "PEP",
       "cik": 77476,
-      "form4_filings_scanned": 15,
+      "form4_filings_scanned": 20,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
