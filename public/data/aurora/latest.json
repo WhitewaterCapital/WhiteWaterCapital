@@ -1,8 +1,8 @@
 {
   "schema_version": "0.2.0",
   "engine_version": "0.1.0",
-  "generated_at": "2026-12-03T13:35:54+00:00",
-  "as_of": "2026-12-02",
+  "generated_at": "2026-12-04T15:20:34+00:00",
+  "as_of": "2026-12-03",
   "model_variant": "mortgage_choice",
   "disclaimer": "Aurora is a structural macro research model (Sustek housing/mortgage DSGE). Outputs are directional scenario analysis for internal decision-support only \u2014 not forecasts, not investment advice. Shock sizes are normalized to a +1% innovation and responses are linearized, so they scale linearly with shock size.",
   "steady_state": {
@@ -867,14 +867,14 @@
     }
   ],
   "regime": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "label": "Restrictive / tightening",
     "scenario_affinity": {
-      "Restrictive / tightening": 0.28,
-      "Expansion": 0.191,
-      "Housing-driven": 0.127,
-      "Demand / valuation boom": 0.177,
-      "Mixed / transitional": 0.225
+      "Restrictive / tightening": 0.273,
+      "Expansion": 0.187,
+      "Housing-driven": 0.133,
+      "Demand / valuation boom": 0.187,
+      "Mixed / transitional": 0.22
     },
     "key_indicators": [
       {
@@ -886,20 +886,20 @@
       {
         "name": "Growth composite (z)",
         "value": null,
-        "z_score": 0.26,
-        "as_of": "2026-12-02"
+        "z_score": 0.27,
+        "as_of": "2026-12-03"
       },
       {
         "name": "Inflation composite (z)",
         "value": null,
         "z_score": 0.86,
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       },
       {
         "name": "10y-2y curve slope",
-        "value": 0.21,
-        "z_score": -0.86,
-        "as_of": "2026-12-02"
+        "value": 0.22,
+        "z_score": -0.85,
+        "as_of": "2026-12-03"
       },
       {
         "name": "Core PCE price index",
@@ -908,28 +908,16 @@
         "as_of": "2026-10-01"
       },
       {
-        "name": "Case-Shiller home price",
-        "value": 2.091,
-        "z_score": -0.17,
-        "as_of": "2026-09-01"
-      },
-      {
-        "name": "BAA-10y credit spread",
-        "value": 1.56,
-        "z_score": -1.13,
-        "as_of": "2026-12-01"
-      },
-      {
         "name": "10y Treasury yield",
-        "value": 5.06,
-        "z_score": 1.96,
-        "as_of": "2026-12-01"
+        "value": 5.07,
+        "z_score": 1.97,
+        "as_of": "2026-12-02"
       },
       {
         "name": "30y mortgage rate",
         "value": 7.21,
         "z_score": 1.85,
-        "as_of": "2026-11-25"
+        "as_of": "2026-12-03"
       }
     ],
     "confidence": "low",
@@ -983,7 +971,7 @@
   "nowcast": {
     "horizon_months": 3,
     "method": "PCA(4) + Ridge, walk-forward time-series CV; OOS R^2 vs naive mean",
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "factors": [
       {
         "factor": "Mkt-RF",
