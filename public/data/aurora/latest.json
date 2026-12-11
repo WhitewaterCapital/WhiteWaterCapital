@@ -1,8 +1,8 @@
 {
   "schema_version": "0.2.0",
   "engine_version": "0.1.0",
-  "generated_at": "2026-12-10T14:22:03+00:00",
-  "as_of": "2026-12-09",
+  "generated_at": "2026-12-11T14:12:35+00:00",
+  "as_of": "2026-12-10",
   "model_variant": "mortgage_choice",
   "disclaimer": "Aurora is a structural macro research model (Sustek housing/mortgage DSGE). Outputs are directional scenario analysis for internal decision-support only \u2014 not forecasts, not investment advice. Shock sizes are normalized to a +1% innovation and responses are linearized, so they scale linearly with shock size.",
   "steady_state": {
@@ -867,14 +867,14 @@
     }
   ],
   "regime": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "label": "Restrictive / tightening",
     "scenario_affinity": {
-      "Restrictive / tightening": 0.269,
-      "Expansion": 0.19,
-      "Housing-driven": 0.143,
-      "Demand / valuation boom": 0.176,
-      "Mixed / transitional": 0.223
+      "Restrictive / tightening": 0.274,
+      "Expansion": 0.193,
+      "Housing-driven": 0.128,
+      "Demand / valuation boom": 0.179,
+      "Mixed / transitional": 0.227
     },
     "key_indicators": [
       {
@@ -887,19 +887,19 @@
         "name": "Growth composite (z)",
         "value": null,
         "z_score": 0.27,
-        "as_of": "2026-12-09"
+        "as_of": "2026-12-10"
       },
       {
         "name": "Inflation composite (z)",
         "value": null,
         "z_score": 0.77,
-        "as_of": "2026-12-09"
+        "as_of": "2026-12-10"
       },
       {
         "name": "10y-2y curve slope",
-        "value": 0.14,
-        "z_score": -0.93,
-        "as_of": "2026-12-09"
+        "value": 0.15,
+        "z_score": -0.92,
+        "as_of": "2026-12-10"
       },
       {
         "name": "Core PCE price index",
@@ -915,26 +915,26 @@
       },
       {
         "name": "BAA-10y credit spread",
-        "value": 1.55,
-        "z_score": -1.14,
-        "as_of": "2026-12-08"
+        "value": 1.57,
+        "z_score": -1.12,
+        "as_of": "2026-12-09"
       },
       {
         "name": "10y Treasury yield",
-        "value": 5.01,
-        "z_score": 1.91,
-        "as_of": "2026-12-08"
+        "value": 4.92,
+        "z_score": 1.83,
+        "as_of": "2026-12-09"
       },
       {
         "name": "30y mortgage rate",
-        "value": 7.21,
-        "z_score": 1.85,
-        "as_of": "2026-12-03"
+        "value": 7.23,
+        "z_score": 1.86,
+        "as_of": "2026-12-10"
       }
     ],
     "confidence": "low",
     "flags": [
-      "1 indicator(s) stale (normal for quarterly data)",
+      "2 indicator(s) stale (normal for quarterly data)",
       "regime signal is weak / transitional"
     ]
   },
@@ -980,122 +980,5 @@
     ],
     "confidence": "medium"
   },
-  "nowcast": {
-    "horizon_months": 3,
-    "method": "PCA(4) + Ridge, walk-forward time-series CV; OOS R^2 vs naive mean",
-    "as_of": "2026-12-09",
-    "factors": [
-      {
-        "factor": "Mkt-RF",
-        "expected_return": null,
-        "oos_r2": 0.0071,
-        "hit_rate": 0.676,
-        "fold_oos_r2": [
-          0.0309,
-          -0.0082,
-          0.0301,
-          -0.0414,
-          0.0895,
-          -0.1745
-        ],
-        "folds_positive": 3,
-        "n_folds": 6,
-        "skillful": false,
-        "confidence": "insufficient"
-      },
-      {
-        "factor": "SMB",
-        "expected_return": null,
-        "oos_r2": -0.1319,
-        "hit_rate": 0.523,
-        "fold_oos_r2": [
-          0.0393,
-          -1.0723,
-          -0.2837,
-          -0.0695,
-          0.0517,
-          0.0527
-        ],
-        "folds_positive": 3,
-        "n_folds": 6,
-        "skillful": false,
-        "confidence": "insufficient"
-      },
-      {
-        "factor": "HML",
-        "expected_return": null,
-        "oos_r2": -0.0178,
-        "hit_rate": 0.523,
-        "fold_oos_r2": [
-          -0.014,
-          -0.0453,
-          -0.0136,
-          0.0242,
-          0.017,
-          -0.1006
-        ],
-        "folds_positive": 2,
-        "n_folds": 6,
-        "skillful": false,
-        "confidence": "insufficient"
-      },
-      {
-        "factor": "RMW",
-        "expected_return": null,
-        "oos_r2": -0.0065,
-        "hit_rate": 0.572,
-        "fold_oos_r2": [
-          -0.0307,
-          0.0668,
-          0.0999,
-          0.0429,
-          0.0059,
-          -0.0522
-        ],
-        "folds_positive": 4,
-        "n_folds": 6,
-        "skillful": false,
-        "confidence": "insufficient"
-      },
-      {
-        "factor": "CMA",
-        "expected_return": null,
-        "oos_r2": -0.0351,
-        "hit_rate": 0.448,
-        "fold_oos_r2": [
-          0.0297,
-          -0.1662,
-          -0.002,
-          -0.0078,
-          -0.0109,
-          -0.0909
-        ],
-        "folds_positive": 1,
-        "n_folds": 6,
-        "skillful": false,
-        "confidence": "insufficient"
-      },
-      {
-        "factor": "Mom",
-        "expected_return": null,
-        "oos_r2": -0.0191,
-        "hit_rate": 0.575,
-        "fold_oos_r2": [
-          -0.0043,
-          0.0381,
-          -0.801,
-          0.0549,
-          0.0582,
-          -0.1152
-        ],
-        "folds_positive": 3,
-        "n_folds": 6,
-        "skillful": false,
-        "confidence": "insufficient"
-      }
-    ],
-    "summary": "No style factor beats a naive mean forecast out-of-sample at the quarterly horizon \u2014 macro state shows no reliable factor-timing edge. Consistent with the weak-predictability literature; treat all point predictions as no-signal.",
-    "book_read": "For a tech-heavy book (long growth/duration, short value): the data-driven nowcaster does NOT provide a dependable macro edge for timing factor rotations. Lean on the structural regime read and risk discipline instead. The only faint signals \u2014 market and momentum tend mildly positive \u2014 are consistent with staying invested, not with adding leverage.",
-    "confidence": "insufficient"
-  }
+  "nowcast": null
 }
