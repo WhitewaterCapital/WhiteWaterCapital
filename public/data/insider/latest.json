@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-04T20:35:48.288Z",
-  "as_of": "2026-12-04",
+  "generated_at": "2026-12-16T20:57:27.219Z",
+  "as_of": "2026-12-16",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",
@@ -20,14 +20,14 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 16
+        "plannedSalesExcluded": 15
       },
       "transactions": []
     },
     {
       "ticker": "MSFT",
       "cik": 789019,
-      "form4_filings_scanned": 39,
+      "form4_filings_scanned": 38,
       "summary": {
         "signalTransactionCount": 1,
         "score": -28,
@@ -55,7 +55,7 @@
     {
       "ticker": "NVDA",
       "cik": 1045810,
-      "form4_filings_scanned": 12,
+      "form4_filings_scanned": 22,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -65,14 +65,14 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 0
+        "plannedSalesExcluded": 1
       },
       "transactions": []
     },
     {
       "ticker": "GOOGL",
       "cik": 1652044,
-      "form4_filings_scanned": 39,
+      "form4_filings_scanned": 26,
       "summary": {
         "signalTransactionCount": 1,
         "score": -28,
@@ -100,7 +100,7 @@
     {
       "ticker": "AMZN",
       "cik": 1018724,
-      "form4_filings_scanned": 20,
+      "form4_filings_scanned": 18,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -117,7 +117,7 @@
     {
       "ticker": "META",
       "cik": 1326801,
-      "form4_filings_scanned": 36,
+      "form4_filings_scanned": 33,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -127,14 +127,14 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 69
+        "plannedSalesExcluded": 64
       },
       "transactions": []
     },
     {
       "ticker": "JPM",
       "cik": 19617,
-      "form4_filings_scanned": 7,
+      "form4_filings_scanned": 6,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -144,7 +144,7 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 1
+        "plannedSalesExcluded": 0
       },
       "transactions": []
     },
@@ -168,7 +168,7 @@
     {
       "ticker": "KO",
       "cik": 21344,
-      "form4_filings_scanned": 6,
+      "form4_filings_scanned": 8,
       "summary": {
         "signalTransactionCount": 3,
         "score": -63,
@@ -244,7 +244,7 @@
     {
       "ticker": "PFE",
       "cik": 78003,
-      "form4_filings_scanned": 13,
+      "form4_filings_scanned": 12,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -278,7 +278,7 @@
     {
       "ticker": "BAC",
       "cik": 70858,
-      "form4_filings_scanned": 32,
+      "form4_filings_scanned": 33,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
