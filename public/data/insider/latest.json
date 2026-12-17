@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-16T20:57:27.219Z",
-  "as_of": "2026-12-16",
+  "generated_at": "2026-12-17T17:50:43.466Z",
+  "as_of": "2026-12-17",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",
@@ -10,7 +10,7 @@
     {
       "ticker": "AAPL",
       "cik": 320193,
-      "form4_filings_scanned": 27,
+      "form4_filings_scanned": 26,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -27,7 +27,7 @@
     {
       "ticker": "MSFT",
       "cik": 789019,
-      "form4_filings_scanned": 38,
+      "form4_filings_scanned": 33,
       "summary": {
         "signalTransactionCount": 1,
         "score": -28,
@@ -55,7 +55,7 @@
     {
       "ticker": "NVDA",
       "cik": 1045810,
-      "form4_filings_scanned": 22,
+      "form4_filings_scanned": 23,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -72,7 +72,7 @@
     {
       "ticker": "GOOGL",
       "cik": 1652044,
-      "form4_filings_scanned": 26,
+      "form4_filings_scanned": 37,
       "summary": {
         "signalTransactionCount": 1,
         "score": -28,
@@ -127,7 +127,7 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 64
+        "plannedSalesExcluded": 69
       },
       "transactions": []
     },
@@ -244,7 +244,7 @@
     {
       "ticker": "PFE",
       "cik": 78003,
-      "form4_filings_scanned": 12,
+      "form4_filings_scanned": 13,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -278,7 +278,7 @@
     {
       "ticker": "BAC",
       "cik": 70858,
-      "form4_filings_scanned": 33,
+      "form4_filings_scanned": 32,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,

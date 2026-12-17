@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2.0",
   "engine_version": "0.3.0",
-  "generated_at": "2026-12-16T20:56:43.259697+00:00",
-  "as_of": "2026-12-16",
+  "generated_at": "2026-12-17T17:50:00.433487+00:00",
+  "as_of": "2026-12-17",
   "universe": [
     "AAPL",
     "MSFT",
@@ -28,8 +28,8 @@
       "estimate_source": null,
       "sue": null,
       "sue_abstain_reason": "ALPHA_VANTAGE_API_KEY not set \u2014 no analyst-estimates adapter configured for this run",
-      "revision_direction": "lowered",
-      "revision_pct": -0.5050505050505092,
+      "revision_direction": "unchanged",
+      "revision_pct": 0.0,
       "revision_abstain_reason": null
     },
     {
@@ -45,8 +45,8 @@
       "estimate_source": null,
       "sue": null,
       "sue_abstain_reason": "ALPHA_VANTAGE_API_KEY not set \u2014 no analyst-estimates adapter configured for this run",
-      "revision_direction": "raised",
-      "revision_pct": 3.184713375796186,
+      "revision_direction": "unchanged",
+      "revision_pct": 0.0,
       "revision_abstain_reason": null
     },
     {
@@ -62,8 +62,8 @@
       "estimate_source": null,
       "sue": null,
       "sue_abstain_reason": "ALPHA_VANTAGE_API_KEY not set \u2014 no analyst-estimates adapter configured for this run",
-      "revision_direction": "raised",
-      "revision_pct": 7.435897435897449,
+      "revision_direction": "unchanged",
+      "revision_pct": 0.0,
       "revision_abstain_reason": null
     }
   ]
