@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T17:35:21.882Z",
-  "as_of": "2026-12-18",
+  "generated_at": "2026-12-21T20:59:21.344Z",
+  "as_of": "2026-12-21",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",
@@ -127,7 +127,7 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 69
+        "plannedSalesExcluded": 64
       },
       "transactions": []
     },

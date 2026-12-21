@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2.0",
   "engine_version": "0.3.0",
-  "generated_at": "2026-12-18T17:34:32.480029+00:00",
-  "as_of": "2026-12-18",
+  "generated_at": "2026-12-21T20:58:38.936637+00:00",
+  "as_of": "2026-12-21",
   "universe": [
     "AAPL",
     "MSFT",
@@ -62,8 +62,25 @@
       "estimate_source": null,
       "sue": null,
       "sue_abstain_reason": "ALPHA_VANTAGE_API_KEY not set \u2014 no analyst-estimates adapter configured for this run",
-      "revision_direction": "lowered",
-      "revision_pct": -5.250596658711221,
+      "revision_direction": "unchanged",
+      "revision_pct": 0.0,
+      "revision_abstain_reason": null
+    },
+    {
+      "ticker": "AAPL",
+      "report_date": "2027-02-04",
+      "session": null,
+      "eps_estimate": 2.94,
+      "eps_actual": null,
+      "fiscal_period": "Dec/2026",
+      "source": "nasdaq",
+      "n_estimates": 10,
+      "eps_estimate_stdev": null,
+      "estimate_source": null,
+      "sue": null,
+      "sue_abstain_reason": "ALPHA_VANTAGE_API_KEY not set \u2014 no analyst-estimates adapter configured for this run",
+      "revision_direction": "raised",
+      "revision_pct": 48.484848484848484,
       "revision_abstain_reason": null
     }
   ]
