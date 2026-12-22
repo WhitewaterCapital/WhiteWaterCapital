@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-21T20:59:21.344Z",
-  "as_of": "2026-12-21",
+  "generated_at": "2026-12-22T19:01:27.791Z",
+  "as_of": "2026-12-22",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",
@@ -20,7 +20,7 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 17
+        "plannedSalesExcluded": 16
       },
       "transactions": []
     },
@@ -55,7 +55,7 @@
     {
       "ticker": "NVDA",
       "cik": 1045810,
-      "form4_filings_scanned": 18,
+      "form4_filings_scanned": 17,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -312,7 +312,7 @@
     {
       "ticker": "CVX",
       "cik": 93410,
-      "form4_filings_scanned": 7,
+      "form4_filings_scanned": 16,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
