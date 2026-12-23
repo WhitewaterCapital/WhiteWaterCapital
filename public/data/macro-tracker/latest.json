@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-22T19:01:29.433Z",
-  "as_of": "2026-12-22",
+  "generated_at": "2026-12-23T18:53:18.991Z",
+  "as_of": "2026-12-23",
   "provenance": "live",
   "source": "Yahoo daily prices (SPDR sector ETFs, SPY, ^TNX); Federal Reserve FOMC calendar; earnings engine",
   "regime": "Downtrend/chop · 4/8 sectors positive · no clear cyclical/defensive tilt · 10y yield steady (-4bp in a month)",

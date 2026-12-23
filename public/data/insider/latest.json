@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-22T19:01:27.791Z",
-  "as_of": "2026-12-22",
+  "generated_at": "2026-12-23T18:53:17.624Z",
+  "as_of": "2026-12-23",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",
@@ -55,7 +55,7 @@
     {
       "ticker": "NVDA",
       "cik": 1045810,
-      "form4_filings_scanned": 17,
+      "form4_filings_scanned": 16,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -117,7 +117,7 @@
     {
       "ticker": "META",
       "cik": 1326801,
-      "form4_filings_scanned": 33,
+      "form4_filings_scanned": 31,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -261,7 +261,7 @@
     {
       "ticker": "F",
       "cik": 37996,
-      "form4_filings_scanned": 15,
+      "form4_filings_scanned": 17,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -346,7 +346,7 @@
     {
       "ticker": "GM",
       "cik": 1467858,
-      "form4_filings_scanned": 3,
+      "form4_filings_scanned": 4,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,

@@ -19,6 +19,7 @@
 {"ticker": "AAPL", "eps_estimate": 1.98, "as_of_date": "2026-10-30"}
 {"ticker": "AAPL", "eps_estimate": 2.94, "as_of_date": "2026-12-21"}
 {"ticker": "AAPL", "eps_estimate": 2.94, "as_of_date": "2026-12-22"}
+{"ticker": "AAPL", "eps_estimate": 2.94, "as_of_date": "2026-12-23"}
 {"ticker": "JPM", "eps_estimate": 1.23, "as_of_date": "2026-09-10"}
 {"ticker": "JPM", "eps_estimate": 4.43, "as_of_date": "2026-09-11"}
 {"ticker": "JPM", "eps_estimate": 2.53, "as_of_date": "2026-09-12"}
@@ -33,6 +34,7 @@
 {"ticker": "JPM", "eps_estimate": 5.91, "as_of_date": "2026-12-18"}
 {"ticker": "JPM", "eps_estimate": 5.91, "as_of_date": "2026-12-21"}
 {"ticker": "JPM", "eps_estimate": 5.92, "as_of_date": "2026-12-22"}
+{"ticker": "JPM", "eps_estimate": 5.92, "as_of_date": "2026-12-23"}
 {"ticker": "KO", "eps_estimate": 1.84, "as_of_date": "2026-09-10"}
 {"ticker": "KO", "eps_estimate": 4.36, "as_of_date": "2026-09-11"}
 {"ticker": "KO", "eps_estimate": 0.78, "as_of_date": "2026-09-12"}
@@ -71,6 +73,7 @@
 {"ticker": "MSFT", "eps_estimate": 4.86, "as_of_date": "2026-12-18"}
 {"ticker": "MSFT", "eps_estimate": 4.86, "as_of_date": "2026-12-21"}
 {"ticker": "MSFT", "eps_estimate": 4.86, "as_of_date": "2026-12-22"}
+{"ticker": "MSFT", "eps_estimate": 4.86, "as_of_date": "2026-12-23"}
 {"ticker": "NVDA", "eps_estimate": 4.35, "as_of_date": "2026-09-10"}
 {"ticker": "NVDA", "eps_estimate": 3.42, "as_of_date": "2026-09-11"}
 {"ticker": "NVDA", "eps_estimate": 4.07, "as_of_date": "2026-09-12"}
@@ -121,3 +124,4 @@
 {"ticker": "XOM", "eps_estimate": 3.97, "as_of_date": "2026-12-18"}
 {"ticker": "XOM", "eps_estimate": 3.97, "as_of_date": "2026-12-21"}
 {"ticker": "XOM", "eps_estimate": 3.97, "as_of_date": "2026-12-22"}
+{"ticker": "XOM", "eps_estimate": 3.97, "as_of_date": "2026-12-23"}
