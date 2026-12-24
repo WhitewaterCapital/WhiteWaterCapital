@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T18:53:17.624Z",
-  "as_of": "2026-12-23",
+  "generated_at": "2026-12-24T18:33:11.840Z",
+  "as_of": "2026-12-24",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",
@@ -20,7 +20,7 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 16
+        "plannedSalesExcluded": 17
       },
       "transactions": []
     },
@@ -117,7 +117,7 @@
     {
       "ticker": "META",
       "cik": 1326801,
-      "form4_filings_scanned": 31,
+      "form4_filings_scanned": 32,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -127,7 +127,7 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 64
+        "plannedSalesExcluded": 69
       },
       "transactions": []
     },
@@ -261,7 +261,7 @@
     {
       "ticker": "F",
       "cik": 37996,
-      "form4_filings_scanned": 17,
+      "form4_filings_scanned": 16,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
