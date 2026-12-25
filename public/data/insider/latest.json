@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T18:33:11.840Z",
-  "as_of": "2026-12-24",
+  "generated_at": "2026-12-25T18:34:54.168Z",
+  "as_of": "2026-12-25",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",

@@ -1,68 +1,68 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T18:33:13.419Z",
-  "as_of": "2026-12-24",
+  "generated_at": "2026-12-25T18:34:55.681Z",
+  "as_of": "2026-12-25",
   "provenance": "live",
   "source": "Yahoo daily prices (SPDR sector ETFs, SPY, ^TNX); Federal Reserve FOMC calendar; earnings engine",
-  "regime": "Downtrend/chop · 5/8 sectors positive · no clear cyclical/defensive tilt · 10y yield steady (+11bp in a month)",
-  "sentiment": 6,
+  "regime": "Uptrend · 5/8 sectors positive · no clear cyclical/defensive tilt · 10y yield steady (+12bp in a month)",
+  "sentiment": 18,
   "breadth": 5,
   "sectors": [
     {
       "sector": "Technology",
       "etf": "XLK",
-      "sentiment": -71,
+      "sentiment": -57,
       "absolute": -100,
-      "note": "XLK lagging the market over 3 months (-10.2% vs SPY; 1-month +0.9%), below both its 50- and 200-day averages."
+      "note": "XLK lagging the market over 3 months (-10.8% vs SPY; 1-month +3.5%), below both its 50- and 200-day averages."
     },
     {
       "sector": "Financials",
       "etf": "XLF",
-      "sentiment": 18,
-      "absolute": 13,
-      "note": "XLF leading the market over 3 months (+6.2% vs SPY; 1-month -1.9%), above its 200-day but below its 50-day average."
+      "sentiment": 44,
+      "absolute": 56,
+      "note": "XLF leading the market over 3 months (+6.4% vs SPY; 1-month -2.9%), above both its 50- and 200-day averages."
     },
     {
       "sector": "Energy",
       "etf": "XLE",
       "sentiment": 20,
-      "absolute": -6,
-      "note": "XLE leading the market over 3 months (+2.9% vs SPY; 1-month +1.5%), above its 200-day but below its 50-day average."
+      "absolute": 4,
+      "note": "XLE leading the market over 3 months (+4.5% vs SPY; 1-month +0.1%), above its 200-day but below its 50-day average."
     },
     {
       "sector": "Healthcare",
       "etf": "XLV",
-      "sentiment": 38,
-      "absolute": 37,
-      "note": "XLV leading the market over 3 months (+10.2% vs SPY; 1-month -1.4%), above its 200-day but below its 50-day average."
+      "sentiment": 52,
+      "absolute": 80,
+      "note": "XLV leading the market over 3 months (+10.5% vs SPY; 1-month -4.7%), above both its 50- and 200-day averages."
     },
     {
       "sector": "Industrials",
       "etf": "XLI",
-      "sentiment": 29,
-      "absolute": 1,
-      "note": "XLI leading the market over 3 months (+4.1% vs SPY; 1-month +2.1%), above its 50-day but below its 200-day average."
+      "sentiment": 26,
+      "absolute": -1,
+      "note": "XLI leading the market over 3 months (+3.6% vs SPY; 1-month +2.0%), above its 50-day but below its 200-day average."
     },
     {
       "sector": "Consumer Disc.",
       "etf": "XLY",
-      "sentiment": 72,
-      "absolute": 85,
-      "note": "XLY leading the market over 3 months (+11.5% vs SPY; 1-month -0.5%), above both its 50- and 200-day averages."
+      "sentiment": 65,
+      "absolute": 87,
+      "note": "XLY leading the market over 3 months (+11.6% vs SPY; 1-month -2.0%), above both its 50- and 200-day averages."
     },
     {
       "sector": "Staples",
       "etf": "XLP",
-      "sentiment": 29,
-      "absolute": 56,
-      "note": "XLP leading the market over 3 months (+13.2% vs SPY; 1-month -3.3%), above its 200-day but below its 50-day average."
+      "sentiment": 20,
+      "absolute": 57,
+      "note": "XLP leading the market over 3 months (+13.3% vs SPY; 1-month -5.5%), above its 200-day but below its 50-day average."
     },
     {
       "sector": "Materials",
       "etf": "XLB",
-      "sentiment": -24,
-      "absolute": -40,
-      "note": "XLB leading the market over 3 months (+4.0% vs SPY; 1-month -2.4%), below both its 50- and 200-day averages."
+      "sentiment": -27,
+      "absolute": -36,
+      "note": "XLB leading the market over 3 months (+4.4% vs SPY; 1-month -3.4%), below both its 50- and 200-day averages."
     }
   ],
   "catalysts": [
@@ -87,5 +87,5 @@
       "importance": "medium"
     }
   ],
-  "summary": "Market-level read is mixed (+6, 5/8 sectors in absolute uptrends). Relative leaders: Consumer Disc. and Healthcare; laggards: Materials and Technology. SPY is -4.0% over 3 months and not above both trend lines; participation is selective."
+  "summary": "Market-level read is constructive (+18, 5/8 sectors in absolute uptrends). Relative leaders: Consumer Disc. and Healthcare; laggards: Materials and Technology. SPY is -3.7% over 3 months and above both trend lines; participation is selective."
 }

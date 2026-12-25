@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "engine_version": "0.1.0",
-  "generated_at": "2026-12-24T18:32:15.687087+00:00",
-  "as_of": "2026-12-23",
+  "generated_at": "2026-12-25T18:33:55.198699+00:00",
+  "as_of": "2026-12-24",
   "universe": [
     "AAPL",
     "MSFT",
@@ -26,7 +26,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -1.6346,
+        "adf_t_stat": -1.5009,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -35,11 +35,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.523295,
-        "ols_intercept": 2.503986,
-        "ols_r_squared": 0.2954
+        "ols_hedge_ratio": 0.528003,
+        "ols_intercept": 2.476272,
+        "ols_r_squared": 0.2994
       },
-      "note": "ADF t-stat -1.635 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -1.501 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -51,7 +51,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -0.9366,
+        "adf_t_stat": -0.8399,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -60,11 +60,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.045665,
-        "ols_intercept": 5.45525,
-        "ols_r_squared": 0.0031
+        "ols_hedge_ratio": 0.035576,
+        "ols_intercept": 5.509266,
+        "ols_r_squared": 0.0019
       },
-      "note": "ADF t-stat -0.937 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -0.840 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -76,7 +76,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -1.3163,
+        "adf_t_stat": -1.2866,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -85,11 +85,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 1.077671,
-        "ols_intercept": -0.515307,
-        "ols_r_squared": 0.4242
+        "ols_hedge_ratio": 1.072932,
+        "ols_intercept": -0.487241,
+        "ols_r_squared": 0.4178
       },
-      "note": "ADF t-stat -1.316 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -1.287 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -101,7 +101,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -1.5056,
+        "adf_t_stat": -1.507,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -110,11 +110,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.534361,
-        "ols_intercept": 3.026686,
-        "ols_r_squared": 0.3238
+        "ols_hedge_ratio": 0.538576,
+        "ols_intercept": 3.005907,
+        "ols_r_squared": 0.323
       },
-      "note": "ADF t-stat -1.506 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -1.507 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -126,7 +126,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -2.687,
+        "adf_t_stat": -2.6845,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -135,11 +135,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.920489,
-        "ols_intercept": 1.653426,
-        "ols_r_squared": 0.7679
+        "ols_hedge_ratio": 0.922972,
+        "ols_intercept": 1.642406,
+        "ols_r_squared": 0.7691
       },
-      "note": "ADF t-stat -2.687 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -2.684 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -151,7 +151,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -1.4811,
+        "adf_t_stat": -1.4396,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -160,11 +160,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.110427,
-        "ols_intercept": 5.517973,
-        "ols_r_squared": 0.0167
+        "ols_hedge_ratio": 0.106315,
+        "ols_intercept": 5.539576,
+        "ols_r_squared": 0.0158
       },
-      "note": "ADF t-stat -1.481 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -1.440 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -176,7 +176,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -2.0866,
+        "adf_t_stat": -2.0423,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -185,11 +185,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.871907,
-        "ols_intercept": 1.073781,
-        "ols_r_squared": 0.2575
+        "ols_hedge_ratio": 0.878162,
+        "ols_intercept": 1.037462,
+        "ols_r_squared": 0.2606
       },
-      "note": "ADF t-stat -2.087 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -2.042 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -201,7 +201,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -1.6878,
+        "adf_t_stat": -1.6585,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -210,11 +210,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.157258,
-        "ols_intercept": 5.313254,
-        "ols_r_squared": 0.026
+        "ols_hedge_ratio": 0.16585,
+        "ols_intercept": 5.270019,
+        "ols_r_squared": 0.0285
       },
-      "note": "ADF t-stat -1.688 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -1.658 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -226,7 +226,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -1.9253,
+        "adf_t_stat": -1.8687,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -235,11 +235,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.42706,
-        "ols_intercept": 4.22337,
-        "ols_r_squared": 0.1532
+        "ols_hedge_ratio": 0.433635,
+        "ols_intercept": 4.193888,
+        "ols_r_squared": 0.1581
       },
-      "note": "ADF t-stat -1.925 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -1.869 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -251,7 +251,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -1.5272,
+        "adf_t_stat": -1.5193,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -260,11 +260,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.863505,
-        "ols_intercept": 0.281823,
-        "ols_r_squared": 0.1839
+        "ols_hedge_ratio": 0.86971,
+        "ols_intercept": 0.244936,
+        "ols_r_squared": 0.1827
       },
-      "note": "ADF t-stat -1.527 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -1.519 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -276,7 +276,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -1.3188,
+        "adf_t_stat": -1.3399,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -285,11 +285,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.181329,
-        "ols_intercept": 4.352665,
-        "ols_r_squared": 0.0252
+        "ols_hedge_ratio": 0.175551,
+        "ols_intercept": 4.380321,
+        "ols_r_squared": 0.0228
       },
-      "note": "ADF t-stat -1.319 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -1.340 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -301,7 +301,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -1.3928,
+        "adf_t_stat": -1.4328,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -310,11 +310,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": -0.088286,
-        "ols_intercept": 5.645916,
-        "ols_r_squared": 0.0048
+        "ols_hedge_ratio": -0.104641,
+        "ols_intercept": 5.716871,
+        "ols_r_squared": 0.0066
       },
-      "note": "ADF t-stat -1.393 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -1.433 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -326,7 +326,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -1.9148,
+        "adf_t_stat": -1.9364,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -335,11 +335,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.186156,
-        "ols_intercept": 4.833363,
-        "ols_r_squared": 0.1076
+        "ols_hedge_ratio": 0.184074,
+        "ols_intercept": 4.843701,
+        "ols_r_squared": 0.104
       },
-      "note": "ADF t-stat -1.915 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -1.936 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -351,7 +351,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -2.0096,
+        "adf_t_stat": -2.0635,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -360,11 +360,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.345378,
-        "ols_intercept": 4.246466,
-        "ols_r_squared": 0.296
+        "ols_hedge_ratio": 0.341156,
+        "ols_intercept": 4.264789,
+        "ols_r_squared": 0.2895
       },
-      "note": "ADF t-stat -2.010 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -2.063 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     },
@@ -376,7 +376,7 @@
       "cointegrated": false,
       "n_obs": 275,
       "cointegration": {
-        "adf_t_stat": -2.4105,
+        "adf_t_stat": -2.5523,
         "adf_lag_used": 0,
         "critical_value_5pct": -3.3377,
         "critical_values": {
@@ -385,11 +385,11 @@
           "10": -3.0462
         },
         "significance": 0.05,
-        "ols_hedge_ratio": 0.892837,
-        "ols_intercept": 1.073629,
-        "ols_r_squared": 0.6371
+        "ols_hedge_ratio": 0.884475,
+        "ols_intercept": 1.110571,
+        "ols_r_squared": 0.6342
       },
-      "note": "ADF t-stat -2.410 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
+      "note": "ADF t-stat -2.552 vs. 5% critical value -3.338 (lag=0, n=273 in the auxiliary regression, MacKinnon 2010 asymptotic N=2 critical values \u2014 see module docstring for the finite-sample-approximation caveat): unit-root null NOT rejected \u2014 no statistical evidence this pair's OLS residual spread is stationary; abstaining rather than forcing a mean-reversion signal onto an untested relationship.",
       "score": null,
       "signal": "abstain-not-cointegrated"
     }
