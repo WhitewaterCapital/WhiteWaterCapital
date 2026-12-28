@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "engine_version": "0.1.0",
-  "generated_at": "2026-12-25T14:35:30+00:00",
+  "generated_at": "2026-12-28T14:56:12+00:00",
   "as_of": "2026-12-24",
   "model_variant": "mortgage_choice",
   "disclaimer": "Aurora is a structural macro research model (Sustek housing/mortgage DSGE). Outputs are directional scenario analysis for internal decision-support only \u2014 not forecasts, not investment advice. Shock sizes are normalized to a +1% innovation and responses are linearized, so they scale linearly with shock size.",
@@ -870,11 +870,11 @@
     "as_of": "2026-12-24",
     "label": "Restrictive / tightening",
     "scenario_affinity": {
-      "Restrictive / tightening": 0.236,
-      "Expansion": 0.188,
-      "Housing-driven": 0.164,
-      "Demand / valuation boom": 0.19,
-      "Mixed / transitional": 0.221
+      "Restrictive / tightening": 0.242,
+      "Expansion": 0.192,
+      "Housing-driven": 0.144,
+      "Demand / valuation boom": 0.195,
+      "Mixed / transitional": 0.226
     },
     "key_indicators": [
       {
