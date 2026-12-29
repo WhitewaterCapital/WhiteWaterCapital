@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2.0",
   "engine_version": "0.3.0",
-  "generated_at": "2026-12-25T18:34:09.576910+00:00",
-  "as_of": "2026-12-25",
+  "generated_at": "2026-12-29T19:48:49.626416+00:00",
+  "as_of": "2026-12-29",
   "universe": [
     "AAPL",
     "MSFT",
@@ -81,6 +81,23 @@
       "sue_abstain_reason": "ALPHA_VANTAGE_API_KEY not set \u2014 no analyst-estimates adapter configured for this run",
       "revision_direction": "unchanged",
       "revision_pct": 0.0,
+      "revision_abstain_reason": null
+    },
+    {
+      "ticker": "KO",
+      "report_date": "2027-02-09",
+      "session": null,
+      "eps_estimate": 0.6,
+      "eps_actual": null,
+      "fiscal_period": "Dec/2026",
+      "source": "nasdaq",
+      "n_estimates": 8,
+      "eps_estimate_stdev": null,
+      "estimate_source": null,
+      "sue": null,
+      "sue_abstain_reason": "ALPHA_VANTAGE_API_KEY not set \u2014 no analyst-estimates adapter configured for this run",
+      "revision_direction": "lowered",
+      "revision_pct": -31.03448275862069,
       "revision_abstain_reason": null
     }
   ]
