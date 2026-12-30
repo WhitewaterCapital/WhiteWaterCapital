@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T19:49:32.653Z",
-  "as_of": "2026-12-29",
+  "generated_at": "2026-12-30T19:16:52.360Z",
+  "as_of": "2026-12-30",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",
@@ -72,7 +72,7 @@
     {
       "ticker": "GOOGL",
       "cik": 1652044,
-      "form4_filings_scanned": 33,
+      "form4_filings_scanned": 39,
       "summary": {
         "signalTransactionCount": 1,
         "score": -28,
@@ -82,7 +82,7 @@
         "distinctInsiders": 1,
         "buyValueUsd": 0,
         "sellValueUsd": 23917,
-        "plannedSalesExcluded": 3
+        "plannedSalesExcluded": 2
       },
       "transactions": [
         {
@@ -117,7 +117,7 @@
     {
       "ticker": "META",
       "cik": 1326801,
-      "form4_filings_scanned": 31,
+      "form4_filings_scanned": 30,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
