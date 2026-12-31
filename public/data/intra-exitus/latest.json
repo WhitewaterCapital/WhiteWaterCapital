@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "engine_version": "0.1.0",
-  "generated_at": "2026-12-30T19:15:34.125548+00:00",
-  "as_of": "2026-12-29",
+  "generated_at": "2026-12-31T19:41:58.677374+00:00",
+  "as_of": "2026-12-30",
   "universe": [
     "AAPL",
     "MSFT",
@@ -22,23 +22,23 @@
       "bias": "short",
       "confidence": "watch",
       "entryZone": [
-        339.26,
-        345.58
+        339.07,
+        345.32
       ],
-      "stop": 364.18,
+      "stop": 364.07,
       "targets": [
-        301.88
+        301.57
       ],
-      "expectedR": -0.04,
-      "sizingPct": 13.61,
+      "expectedR": -0.01,
+      "sizingPct": 13.56,
       "timeStop": "Exit if the first target isn't tagged within ~30 trading days (~6 weeks), or re-evaluate at the next earnings print.",
-      "rationale": "Downtrend; enter on a pullback to the 342.42 anchor with the stop 1.5 ATR beyond the recent swing high (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b114%). Expectancy -0.04R <= bar \u2014 watch.",
+      "rationale": "Downtrend; enter on a pullback to the 342.20 anchor with the stop 1.5 ATR beyond the recent swing high (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b114%). Expectancy -0.01R <= bar \u2014 watch.",
       "invalidations": [
-        "A close beyond 364.18 breaks structure and voids the trend setup.",
+        "A close beyond 364.07 breaks structure and voids the trend setup.",
         "Regime flips to high-vol \u2014 halve size or stand aside."
       ],
-      "lastClose": 343.4,
-      "asOf": "2026-12-29"
+      "lastClose": 339.98,
+      "asOf": "2026-12-30"
     },
     {
       "ticker": "MSFT",
@@ -46,23 +46,24 @@
       "bias": "short",
       "confidence": "actionable",
       "entryZone": [
-        455.69,
-        468.19
+        455.82,
+        468.1
       ],
-      "stop": 503.55,
+      "stop": 496.64,
       "targets": [
-        383.9
+        394.59,
+        353.77
       ],
-      "expectedR": 0.1,
-      "sizingPct": 9.52,
+      "expectedR": 0.11,
+      "sizingPct": 11.17,
       "timeStop": "Exit if the first target isn't tagged within ~30 trading days (~6 weeks), or re-evaluate at the next earnings print.",
-      "rationale": "Downtrend; enter on a pullback to the 461.94 anchor with the stop 1.5 ATR beyond the recent swing high (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b125%).",
+      "rationale": "Downtrend; enter on a pullback to the 461.96 anchor with the stop 1.5 ATR beyond the recent swing high (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b125%).",
       "invalidations": [
-        "A close beyond 503.55 breaks structure and voids the trend setup.",
+        "A close beyond 496.64 breaks structure and voids the trend setup.",
         "Regime flips to high-vol \u2014 halve size or stand aside."
       ],
-      "lastClose": 461.84,
-      "asOf": "2026-12-29"
+      "lastClose": 462.17,
+      "asOf": "2026-12-30"
     },
     {
       "ticker": "NVDA",
@@ -70,23 +71,23 @@
       "bias": "short",
       "confidence": "watch",
       "entryZone": [
-        137.21,
-        145.19
+        136.89,
+        144.68
       ],
-      "stop": 171.69,
+      "stop": 165.1,
       "targets": [
-        85.49
+        94.57
       ],
-      "expectedR": 0.18,
-      "sizingPct": 3.98,
+      "expectedR": 0.2,
+      "sizingPct": 4.85,
       "timeStop": "Exit if the first target isn't tagged within ~30 trading days (~6 weeks), or re-evaluate at the next earnings print.",
-      "rationale": "Downtrend; enter on a pullback to the 141.20 anchor with the stop 1.5 ATR beyond the recent swing high (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b147%). NOTE: stop is 25% of price (>15%) \u2014 structure is too loose for a clean swing; watch, don't force it.",
+      "rationale": "Downtrend; enter on a pullback to the 140.79 anchor with the stop 1.5 ATR beyond the recent swing high (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b146%). NOTE: stop is 21% of price (>15%) \u2014 structure is too loose for a clean swing; watch, don't force it.",
       "invalidations": [
-        "A close beyond 171.69 breaks structure and voids the trend setup.",
+        "A close beyond 165.1 breaks structure and voids the trend setup.",
         "Regime flips to high-vol \u2014 halve size or stand aside."
       ],
-      "lastClose": 140.11,
-      "asOf": "2026-12-29"
+      "lastClose": 136.67,
+      "asOf": "2026-12-30"
     },
     {
       "ticker": "JPM",
@@ -94,41 +95,47 @@
       "bias": "short",
       "confidence": "watch",
       "entryZone": [
-        307.55,
-        313.27
+        307.42,
+        313.0
       ],
-      "stop": 338.48,
+      "stop": 338.28,
       "targets": [
-        276.62
+        276.56
       ],
       "expectedR": 0.07,
-      "sizingPct": 9.94,
+      "sizingPct": 9.96,
       "timeStop": "Exit if the first target isn't tagged within ~30 trading days (~6 weeks), or re-evaluate at the next earnings print.",
-      "rationale": "Downtrend; enter on a pullback to the 310.41 anchor with the stop 1.5 ATR beyond the recent swing high (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b115%). Even a 1.5R target is beyond a realistic 30-day move (\u00b115%) \u2014 stop too wide for this volatility; watch.",
+      "rationale": "Downtrend; enter on a pullback to the 310.21 anchor with the stop 1.5 ATR beyond the recent swing high (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b115%). Even a 1.5R target is beyond a realistic 30-day move (\u00b115%) \u2014 stop too wide for this volatility; watch.",
       "invalidations": [
-        "A close beyond 338.48 breaks structure and voids the trend setup.",
+        "A close beyond 338.28 breaks structure and voids the trend setup.",
         "Regime flips to high-vol \u2014 halve size or stand aside."
       ],
-      "lastClose": 311.19,
-      "asOf": "2026-12-29"
+      "lastClose": 308.22,
+      "asOf": "2026-12-30"
     },
     {
       "ticker": "XOM",
-      "regime": "mean-revert",
-      "bias": "none",
-      "confidence": "watch",
-      "entryZone": null,
-      "stop": null,
-      "targets": [],
-      "expectedR": null,
-      "sizingPct": null,
-      "timeStop": "\u2014",
-      "rationale": "Only 0.2 sigma from the mean \u2014 inside the 1.5 sigma entry threshold. Wait for a wider stretch.",
-      "invalidations": [
-        "Re-check when price stretches past 1.5 sigma."
+      "regime": "trend",
+      "bias": "short",
+      "confidence": "actionable",
+      "entryZone": [
+        157.46,
+        160.47
       ],
-      "lastClose": 162.84,
-      "asOf": "2026-12-29"
+      "stop": 170.11,
+      "targets": [
+        138.49
+      ],
+      "expectedR": 0.03,
+      "sizingPct": 12.45,
+      "timeStop": "Exit if the first target isn't tagged within ~30 trading days (~6 weeks), or re-evaluate at the next earnings print.",
+      "rationale": "Downtrend; enter on a pullback to the 158.96 anchor with the stop 1.5 ATR beyond the recent swing high (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b119%).",
+      "invalidations": [
+        "A close beyond 170.11 breaks structure and voids the trend setup.",
+        "Regime flips to high-vol \u2014 halve size or stand aside."
+      ],
+      "lastClose": 161.81,
+      "asOf": "2026-12-30"
     },
     {
       "ticker": "KO",
@@ -136,23 +143,23 @@
       "bias": "short",
       "confidence": "watch",
       "entryZone": [
-        93.67,
-        95.05
+        93.66,
+        95.01
       ],
-      "stop": 99.27,
+      "stop": 99.22,
       "targets": [
-        88.07
+        88.1
       ],
-      "expectedR": -0.16,
-      "sizingPct": 16.73,
+      "expectedR": -0.17,
+      "sizingPct": 16.85,
       "timeStop": "Exit if the first target isn't tagged within ~30 trading days (~6 weeks), or re-evaluate at the next earnings print.",
-      "rationale": "Downtrend; enter on a pullback to the 94.36 anchor with the stop 1.5 ATR beyond the recent swing high (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b19%). Even a 1.5R target is beyond a realistic 30-day move (\u00b19%) \u2014 stop too wide for this volatility; watch.",
+      "rationale": "Downtrend; enter on a pullback to the 94.34 anchor with the stop 1.5 ATR beyond the recent swing high (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b18%). Even a 1.5R target is beyond a realistic 30-day move (\u00b18%) \u2014 stop too wide for this volatility; watch.",
       "invalidations": [
-        "A close beyond 99.27 breaks structure and voids the trend setup.",
+        "A close beyond 99.22 breaks structure and voids the trend setup.",
         "Regime flips to high-vol \u2014 halve size or stand aside."
       ],
-      "lastClose": 94.7,
-      "asOf": "2026-12-29"
+      "lastClose": 94.11,
+      "asOf": "2026-12-30"
     },
     {
       "ticker": "F",
@@ -160,23 +167,23 @@
       "bias": "long",
       "confidence": "actionable",
       "entryZone": [
-        11.92,
-        12.27
+        11.96,
+        12.29
       ],
-      "stop": 10.58,
+      "stop": 10.6,
       "targets": [
-        14.8
+        14.82
       ],
-      "expectedR": 0.04,
-      "sizingPct": 7.26,
+      "expectedR": 0.05,
+      "sizingPct": 7.27,
       "timeStop": "Exit if the first target isn't tagged within ~30 trading days (~6 weeks), or re-evaluate at the next earnings print.",
-      "rationale": "Uptrend; enter on a pullback to the 12.09 anchor with the stop 1.5 ATR beyond the recent swing low (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b130%).",
+      "rationale": "Uptrend; enter on a pullback to the 12.12 anchor with the stop 1.5 ATR beyond the recent swing low (dynamic buffer). Targets at 1.5R/2.5R/4R, kept only within a realistic 30-day move (\u00b129%).",
       "invalidations": [
-        "A close beyond 10.58 breaks structure and voids the trend setup.",
+        "A close beyond 10.6 breaks structure and voids the trend setup.",
         "Regime flips to high-vol \u2014 halve size or stand aside."
       ],
-      "lastClose": 12.52,
-      "asOf": "2026-12-29"
+      "lastClose": 12.43,
+      "asOf": "2026-12-30"
     }
   ]
 }

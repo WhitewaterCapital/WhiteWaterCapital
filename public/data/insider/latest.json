@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-30T19:16:52.360Z",
-  "as_of": "2026-12-30",
+  "generated_at": "2026-12-31T19:43:21.322Z",
+  "as_of": "2026-12-31",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",
@@ -20,7 +20,7 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 16
+        "plannedSalesExcluded": 17
       },
       "transactions": []
     },
@@ -110,14 +110,14 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 11
+        "plannedSalesExcluded": 10
       },
       "transactions": []
     },
     {
       "ticker": "META",
       "cik": 1326801,
-      "form4_filings_scanned": 30,
+      "form4_filings_scanned": 31,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
@@ -127,14 +127,14 @@
         "distinctInsiders": 0,
         "buyValueUsd": 0,
         "sellValueUsd": 0,
-        "plannedSalesExcluded": 64
+        "plannedSalesExcluded": 69
       },
       "transactions": []
     },
     {
       "ticker": "JPM",
       "cik": 19617,
-      "form4_filings_scanned": 6,
+      "form4_filings_scanned": 2,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
