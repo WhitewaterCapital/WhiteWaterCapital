@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-31T19:43:21.322Z",
-  "as_of": "2026-12-31",
+  "generated_at": "2027-01-01T19:41:25.533Z",
+  "as_of": "2027-01-01",
   "window_days": 90,
   "provenance": "live",
   "source": "SEC EDGAR Form 4 (open-market P/S only; 10b5-1 planned sales excluded)",
@@ -82,7 +82,7 @@
         "distinctInsiders": 1,
         "buyValueUsd": 0,
         "sellValueUsd": 23917,
-        "plannedSalesExcluded": 2
+        "plannedSalesExcluded": 3
       },
       "transactions": [
         {
@@ -278,7 +278,7 @@
     {
       "ticker": "BAC",
       "cik": 70858,
-      "form4_filings_scanned": 33,
+      "form4_filings_scanned": 35,
       "summary": {
         "signalTransactionCount": 0,
         "score": 0,
